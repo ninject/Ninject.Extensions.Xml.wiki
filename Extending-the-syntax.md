@@ -16,6 +16,7 @@ public class MyModule : NinjectModule
 # Adding a new scope type
 New scope types can be added by implementing the IScopeHandler interface as shown by the code blow:
 
+
 ```csharp    
 public class SingletonScopeHandler : NinjectComponent, IScopeHandler
 {
@@ -32,5 +33,4 @@ public class SingletonScopeHandler : NinjectComponent, IScopeHandler
         syntax.InSingletonScope();
     }
 }
-
 ```
