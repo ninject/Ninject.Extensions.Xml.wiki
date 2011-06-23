@@ -3,30 +3,32 @@ The implementation of the XML extension is highly extendable so that other Ninje
 ## General information
 All the extensions are done by adding new Ninject components to the kernel components. Therefore create a new Ninject Module and add the component as shown in the code below:
 
-    public class MyModule : NinjectModule
+```csharp
+public class MyModule : NinjectModule
+{
+    public override void Load()
     {
-        public override void Load()
-        {
-            Kernel.Components.Add<IScopeHandler, NamedScopeHandler>();
-        }
+        Kernel.Components.Add<IScopeHandler, NamedScopeHandler>();
     }
+}
 
 
 ## Adding a new scope type
 New scope types can be added by implementing the IScopeHandler interface as shown by the code blow:
-    
-    public class SingletonScopeHandler : NinjectComponent, IScopeHandler
-    {
-        public string ScopeName
-        {
-            get
-            {
-                return "singleton";
-            }
-        }
 
-        public void SetScope(IBindingInSyntax<object> syntax)
+```csharp    
+public class SingletonScopeHandler : NinjectComponent, IScopeHandler
+{
+    public string ScopeName
+    {
+        get
         {
-            syntax.InSingletonScope();
+            return "singleton";
         }
     }
+
+    public void SetScope(IBindingInSyntax<object> syntax)
+    {
+        syntax.InSingletonScope();
+    }
+}
