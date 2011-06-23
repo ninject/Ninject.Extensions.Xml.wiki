@@ -32,4 +32,5 @@ public class SingletonScopeHandler : NinjectComponent, IScopeHandler
         syntax.InSingletonScope();
     }
 }
+
 ```
