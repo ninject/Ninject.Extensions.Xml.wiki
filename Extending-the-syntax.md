@@ -3,7 +3,7 @@ The implementation of the XML extension is highly extendable so that other Ninje
 # General information
 All the extensions are done by adding new Ninject components to the kernel components. Therefore create a new Ninject Module and add the component as shown in the code below:
 
-```csharp
+<pre class="syntax brush-csharp">
 public class MyModule : NinjectModule
 {
     public override void Load()
@@ -11,13 +11,13 @@ public class MyModule : NinjectModule
         Kernel.Components.Add<IScopeHandler, NamedScopeHandler>();
     }
 }
-```
+</pre>
 
 # Adding a new scope type
 New scope types can be added by implementing the IScopeHandler interface as shown by the code blow:
 
 
-```csharp    
+<pre class="syntax brush-csharp">   
 public class SingletonScopeHandler : NinjectComponent, IScopeHandler
 {
     public string ScopeName
@@ -33,4 +33,4 @@ public class SingletonScopeHandler : NinjectComponent, IScopeHandler
         syntax.InSingletonScope();
     }
 }
-```
+</pre>
