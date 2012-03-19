@@ -2,7 +2,7 @@
 The XML extension adds XML kernel configuration to Ninject.
 
 *Binaries*
-Current release: "https://github.com/ninject/ninject.extensions.xml/downloads":https://github.com/ninject/ninject.extensions.xml/downloads
+Current release: "http://code.google.com/p/ninject2/downloads/list?q=Ninject.Extensions.Xml":http://code.google.com/p/ninject2/downloads/list?q=Ninject.Extensions.Xml
 Latest build: "http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt268&buildId=lastSuccessful&tab=artifacts":http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt268&buildId=lastSuccessful&tab=artifacts
 
 *Documentation*: 
