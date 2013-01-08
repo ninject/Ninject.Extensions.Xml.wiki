@@ -41,10 +41,10 @@ In case you want to configure a named binding you can add an optional "name" att
 
 ### scope attribute (optional)
 A binding can contain an optional scope attribute that defines the scope. It defaults to transient if none is declared. The following values are allowed:
-* **transient**: is equivalent to InTransientScope()
-* **singleton**: is equivalent to InSingletonScope()
-* **thread**: is equivalent to InThreadScope()
-* **request**: is equivalent to InRequestScope() this option requires that you are using the Ninject.Web.Common.Xml extension
+* **transient**: is equivalent to <code class="syntax brush-csharp">InTransientScope()</code>
+* **singleton**: is equivalent to <code class="syntax brush-csharp">InSingletonScope()</code>
+* **thread**: is equivalent to <code class="syntax brush-csharp">InThreadScope()</code>
+* **request**: is equivalent to <code class="syntax brush-csharp">InRequestScope()</code> this option requires that you are using the Ninject.Web.Common.Xml extension
 
 ## Type definitions
 All the types configured by the bindings must be defined as assembly qualified names: http://msdn.microsoft.com/de-de/library/system.type.assemblyqualifiedname.aspx
