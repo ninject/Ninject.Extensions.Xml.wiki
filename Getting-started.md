@@ -4,7 +4,8 @@ In order to use XML configuration you need to create one or more XML files that 
 <pre class="syntax brush-csharp">
 ```text
 this.Kernel.Load("myXmlConfigurationModule.xml");
-```</pre>
+```
+</pre>
 
 
 
