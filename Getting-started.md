@@ -39,6 +39,13 @@ Alternatively to the "to" attibute you can use the "toProvider" attribute to def
 ### name attribute (optional)
 In case you want to configure a named binding you can add an optional "name" attribute to the binding to define the name of the binding.
 
+### scope attribute (optional)
+A binding can contain an optional scope attribute that defines the scope. It defaults to transient if none is declared. The following values are allowed:
+* transient: is equivalent to InTransientScope()
+* singleton: is equivalent to InSingletonScope()
+* thread: is equivalent to InThreadScope()
+* request: is equivalent to InRequestScope() this option requires that you are using the Ninject.Web.Common.Xml extension
+
 ## Type definitions
 All the types configured by the bindings must be defined as assembly qualified names: http://msdn.microsoft.com/de-de/library/system.type.assemblyqualifiedname.aspx
 
