@@ -8,7 +8,5 @@ Latest build: "http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt268&bui
 *Documentation*: 
 # [[Purpose]]
 # [[Getting Started]]
-# [[Named Bindings]]
-# [[Scopes]]
 # [[Metadata]]
 # [[Extending the syntax]]
