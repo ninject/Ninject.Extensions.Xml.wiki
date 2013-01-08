@@ -25,19 +25,18 @@ The xml file must contain an xml configuration module like shown this the follow
 The xml configuration must contain the root element module. This is used to define the unique name of the module using its name attribute. The module element contains one or more bind elements to configure the bindings.
 
 ## bind Element
-Each bind element defines one Ninject binding. It is comparable to a call to <code class="syntax brush-csharp">kernel.Bind<IService>().To<Service>()</code>.
+Each bind element defines one Ninject binding. It is comparable to a call to <code class="syntax brush-csharp">kernel.Bind&lt;IService&gt;().To&lt;Service&gt;()</code>.
 
 ### service attribute
 The service attribute defines the servce type of the binding. It is equivalent to the <code class="syntax brush-csharp">kernel.Bind<IService>()</code> method.
 
 ### to attribute
-The to attribute defines the implementation type of the binding. It is equivalent to the <code class="syntax brush-csharp">.To<Service>()</code> method.
+The to attribute defines the implementation type of the binding. It is equivalent to the <code class="syntax brush-csharp">.To&lt;Service&gt;()</code> method.
 
 ### toProvider attribute
-Alternatively to the to attibute you can use the toProvider attribute to define a Ninject provider instead of an implementation type. It is equivalent to the <code class="syntax brush-csharp">.ToPrivider<ServiceProvider>()</code> method.
+Alternatively to the to attibute you can use the toProvider attribute to define a Ninject provider instead of an implementation type. It is equivalent to the <code class="syntax brush-csharp">.ToPrivider&lt;ServiceProvider&gt;()</code> method.
 
 ## Type definitions
 All the types configured by the bindings must be defined as assembly qualified names: http://msdn.microsoft.com/de-de/library/system.type.assemblyqualifiedname.aspx
-
 
 Continue reading: [[Named Bindings]]
