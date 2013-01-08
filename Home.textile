@@ -6,5 +6,9 @@ Current release: "http://code.google.com/p/ninject2/downloads/list?q=Ninject.Ext
 Latest build: "http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt268&buildId=lastSuccessful&tab=artifacts":http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt268&buildId=lastSuccessful&tab=artifacts
 
 *Documentation*: 
-# [[XML Configuration Syntax]]
+# [[Purpose]]
+# [[Basic XML Configuration Syntax]]
+# [[Named Bindings]]
+# [[Scopes]]
+# [[Metadata]]
 # [[Extending the syntax]]
