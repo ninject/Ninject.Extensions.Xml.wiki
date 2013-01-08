@@ -34,7 +34,7 @@ The service attribute defines the servce type of the binding. It is equivalent t
 The to attribute defines the implementation type of the binding. It is equivalent to the <code class="syntax brush-csharp">.To&lt;Service&gt;()</code> method.
 
 ### toProvider attribute
-Alternatively to the to attibute you can use the toProvider attribute to define a Ninject provider instead of an implementation type. It is equivalent to the <code class="syntax brush-csharp">.ToPrivider&lt;ServiceProvider&gt;()</code> method.
+Alternatively to the to attibute you can use the toProvider attribute to define a Ninject provider instead of an implementation type. It is equivalent to the <code class="syntax brush-csharp">.ToProvider&lt;ServiceProvider&gt;()</code> method.
 
 ## Type definitions
 All the types configured by the bindings must be defined as assembly qualified names: http://msdn.microsoft.com/de-de/library/system.type.assemblyqualifiedname.aspx
