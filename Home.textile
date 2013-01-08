@@ -7,7 +7,7 @@ Latest build: "http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt268&bui
 
 *Documentation*: 
 # [[Purpose]]
-# [[Basic XML Configuration Syntax]]
+# [[Getting Started]]
 # [[Named Bindings]]
 # [[Scopes]]
 # [[Metadata]]
