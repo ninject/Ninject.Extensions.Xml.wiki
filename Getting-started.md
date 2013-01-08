@@ -49,4 +49,4 @@ A binding can contain an optional scope attribute that defines the scope. It def
 ## Type definitions
 All the types configured by the bindings must be defined as assembly qualified names: http://msdn.microsoft.com/de-de/library/system.type.assemblyqualifiedname.aspx
 
-Continue reading: [[Named Bindings]]
+Continue reading: [[Metadata]]
