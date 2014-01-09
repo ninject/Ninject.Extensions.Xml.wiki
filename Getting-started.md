@@ -5,7 +5,7 @@ In order to use XML configuration you need to create one or more XML files that 
 this.Kernel.Load("myXmlConfigurationModule.xml");
 </pre>
 
-# Basig XML Configuration Syntax
+# Basic XML Configuration Syntax
 The xml file must contain an xml configuration module like shown this the following example:
 
 <pre class="syntax brush-xml">
