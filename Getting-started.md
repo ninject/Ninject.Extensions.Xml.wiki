@@ -8,8 +8,7 @@ this.Kernel.Load("myXmlConfigurationModule.xml");
 # Basic XML Configuration Syntax
 The xml file must contain an xml configuration module like shown this the following example:
 
-<pre class="syntax brush-xml">
-```text
+```xml
 <module name="myXmlConfigurationModule">
     <bind service="MyNamespace.IMyService, MyAssembly"
           to="MyNamespace.MyServiceImplementation, MyAssembly" />
@@ -17,7 +16,6 @@ The xml file must contain an xml configuration module like shown this the follow
           to="MyNamespace.MyOtherServiceImplementation, MyAssembly" />
 </module>
 ```
-</pre>
 
 ## module Element
 The xml configuration must contain the root element module. This is used to define the unique name of the module using its name attribute. The module element contains one or more bind elements to configure the bindings.
