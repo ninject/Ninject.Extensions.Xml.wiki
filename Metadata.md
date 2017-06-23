@@ -1,4 +1,4 @@
-In case you want to add metadata to a binding you can add one or more metadata elements to a bdingsing like shown in the following example:
+In case you want to add metadata to a binding you can add one or more metadata elements to a binding like shown in the following example:
 
 ```xml
 <module name="myXmlConfigurationModule">
